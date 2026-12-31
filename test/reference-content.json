@@ -1,0 +1,55 @@
+{
+  "contact": {
+    "name": "Alex Example",
+    "email": "alex.example@example.com",
+    "phone": "(555) 010-0199",
+    "linkedin": "www.linkedin.com/in/alex-example",
+    "github": "github.com/alex-example"
+  },
+  "boldAuthorName": "Alex Example",
+  "education": [
+    {
+      "org": "Example State University",
+      "location": "Example City, ZZ",
+      "title": "B.S. in Computer Science",
+      "year": "May 2024"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "items": "TypeScript, Python, SQL"
+    },
+    {
+      "category": "Tools",
+      "items": "Git, Docker, PostgreSQL"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Sample Recipe Organizer",
+      "location": "Example City, ZZ",
+      "subtitle": "Fictional personal project",
+      "dates": "2023 – Present",
+      "bullets": [
+        "Built a sample web app for collecting and searching imaginary recipes",
+        "Added automated tests, covering **90% of the sample codebase**"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Fictional Widgets Inc.",
+      "location": "Example City, ZZ",
+      "role": "Software Developer",
+      "dates": "Jun. 2024 – Present",
+      "bullets": [
+        "Developed and maintained a fictional inventory service",
+        "Reduced sample report generation time by **25%**"
+      ]
+    }
+  ],
+  "publications": [
+    "Alex Example, Sam Sample, “A Fictional Study of Sample Data”, Example Conference, 2024."
+  ]
+}

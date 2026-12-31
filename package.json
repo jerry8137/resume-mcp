@@ -1,0 +1,35 @@
+{
+  "name": "resume-mcp",
+  "version": "1.0.0",
+  "description": "Word-style one-page resume renderer as a stdio MCP server and CLI",
+  "type": "module",
+  "main": "render.mjs",
+  "bin": {
+    "resume-mcp": "server.mjs",
+    "resume-mcp-cli": "cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node cli.mjs render --json test/reference-content.json --out output/example.pdf"
+  },
+  "keywords": [
+    "resume",
+    "cv",
+    "mcp",
+    "pdf"
+  ],
+  "author": "jerry8137",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jerry8137/resume-mcp.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "playwright": "1.65.2",
+    "zod": "^4.6.7"
+  }
+}
