@@ -1,0 +1,39 @@
+/* Word-style resume: Arial 10 pt body, 14 pt bold name. */
+@page { size: Letter; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: Arial, Arimo, "Liberation Sans", sans-serif;
+  font-size: 10.08pt;
+  line-height: 13.68pt;
+  color: #000;
+  padding: 36.7pt 35.5pt 30pt 36pt;
+  -webkit-print-color-adjust: exact;
+}
+header { text-align: center; }
+.name { font-size: 13.92pt; font-weight: bold; line-height: 16pt; }
+/* double rule under the contact line: two 0.72 pt rules with a 0.72 pt gap */
+.contact {
+  line-height: 13.5pt; padding-bottom: 3.4pt;
+  background:
+    linear-gradient(#000, #000) left bottom / 100% 0.72pt no-repeat,
+    linear-gradient(#000, #000) left calc(100% - 1.44pt) / 100% 0.72pt no-repeat;
+}
+a { color: #0563c1; text-decoration: underline; }
+a.plain { color: inherit; text-decoration: none; }
+h2 {
+  font-size: 10.08pt; font-weight: bold; line-height: 13.5pt;
+  margin: 0; padding: 8.3pt 0 0 0;
+  border-top: 0.72pt solid #000;
+}
+h2.first { border-top: none; padding-top: 5.2pt; }
+section { margin: 0; }
+.row { display: flex; justify-content: space-between; align-items: baseline; }
+.row .l { flex: 1 1 auto; }
+.row .r { flex: 0 0 auto; padding-left: 12pt; text-align: right; white-space: nowrap; }
+.entry.next { margin-top: 3.1pt; }
+ul { list-style: none; margin: 3.1pt 0 0 0; padding: 0; }
+li { position: relative; padding-left: 24.1pt; }
+/* Wingdings round bullet, about 4.6 pt across */
+li::before { content: ""; position: absolute; left: 1.3pt; top: 4.1pt; width: 4.6pt; height: 4.6pt; border-radius: 50%; background: #000; }
+.pub + .pub { margin-top: 3.1pt; }
